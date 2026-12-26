@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Share a good thing · Goodlight</title>
+<meta name="description" content="Add a good thing you discovered. It stays in your browser.">
+<link rel="canonical" href="https://168-113-169-196.sslip.io/good-news/share/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Goodlight">
+<meta property="og:title" content="Share a good thing · Goodlight">
+<meta property="og:description" content="Add a good thing you discovered. It stays in your browser.">
+<meta property="og:url" content="https://168-113-169-196.sslip.io/good-news/share/">
+<meta property="og:image" content="https://168-113-169-196.sslip.io/good-news/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://168-113-169-196.sslip.io/good-news/og.png">
+<meta name="theme-color" content="#fff7ea">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../"><span class="sun" aria-hidden="true"></span><span>Goodlight</span></a>
+  <nav aria-label="Main">
+    <a href="../">Feed</a>
+    <a href="../world/">Around the world</a>
+    <a href="../how/">How it works</a>
+    <a href="../share/">Share a good thing</a>
+  </nav>
+</header>
+<main class="prose">
+
+<h1>Share a good thing</h1>
+<p class="lead">Found something good that the news missed? Write it down here. Your notes are saved only in this browser, and you can copy them to share with someone.</p>
+<form class="panel share-form" id="share-form">
+  <label>What happened?<input name="title" maxlength="140" required placeholder="Our street planted 30 trees on Saturday"></label>
+  <label>Where?<input name="place" maxlength="80" placeholder="City or country"></label>
+  <label>Link, if there is one (optional)<input name="url" type="url" placeholder="https://"></label>
+  <label>A few words (optional)<textarea name="note" rows="3" maxlength="400"></textarea></label>
+  <div><button class="btn primary" type="submit">Add to my good things</button></div>
+  <p class="note">Nothing is sent to a server. Please only add things you know are true.</p>
+</form>
+<h2>My good things</h2>
+<ul class="local-list" id="mine"></ul>
+<p class="note" id="mine-empty">Nothing added yet.</p>
+<script>
+(function(){
+  var KEY="goodlight-mine";
+  function load(){try{return JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){return []}}
+  function save(v){try{localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}}
+  function esc(s){return String(s||"").replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+  function render(){
+    var items=load(), ul=document.getElementById("mine");
+    ul.innerHTML=items.map(function(it,i){
+      var link = it.url && /^https:\/\//.test(it.url) ? ' · <a href="'+esc(it.url)+'" target="_blank" rel="noopener">link ↗</a>' : "";
+      return "<li><strong>"+esc(it.title)+"</strong>"+(it.place?" · "+esc(it.place):"")+link+(it.note?"<br>"+esc(it.note):"")+'<br><button class="icon-btn" type="button" data-del="'+i+'">Remove</button></li>';
+    }).join("");
+    document.getElementById("mine-empty").hidden = items.length>0;
+  }
+  document.getElementById("share-form").addEventListener("submit", function(e){
+    e.preventDefault();
+    var f=e.target, items=load();
+    items.unshift({title:f.title.value.trim(), place:f.place.value.trim(), url:f.url.value.trim(), note:f.note.value.trim()});
+    save(items.slice(0,100)); f.reset(); render();
+  });
+  document.getElementById("mine").addEventListener("click", function(e){
+    var b=e.target.closest("[data-del]"); if(!b) return;
+    var items=load(); items.splice(+b.dataset.del,1); save(items); render();
+  });
+  render();
+})();
+</script>
+
+</main>
+<footer class="foot">
+  <p>Goodlight shows only good things happening in the world. Every story links to the publisher that reported it.</p>
+  <p>Built for the poidh bounty <a href="https://poidh.xyz/base/bounty/1627" rel="noopener">“Build a social feed that only shows good things happening in the world” (#1627 on Base)</a>. <a href="https://github.com/miraiscout-dev/goodlight">Open-source code (MIT)</a>.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Goodlight finds good news</title>
+<meta name="description" content="How Goodlight sources, checks and refreshes real positive stories.">
+<link rel="canonical" href="https://168-113-169-196.sslip.io/good-news/how/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Goodlight">
+<meta property="og:title" content="How Goodlight finds good news">
+<meta property="og:description" content="How Goodlight sources, checks and refreshes real positive stories.">
+<meta property="og:url" content="https://168-113-169-196.sslip.io/good-news/how/">
+<meta property="og:image" content="https://168-113-169-196.sslip.io/good-news/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://168-113-169-196.sslip.io/good-news/og.png">
+<meta name="theme-color" content="#fff7ea">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../"><span class="sun" aria-hidden="true"></span><span>Goodlight</span></a>
+  <nav aria-label="Main">
+    <a href="../">Feed</a>
+    <a href="../world/">Around the world</a>
+    <a href="../how/">How it works</a>
+    <a href="../share/">Share a good thing</a>
+  </nav>
+</header>
+<main class="prose">
+
+<h1>How Goodlight finds good news</h1>
+<p class="lead">Goodlight is an automatic morning feed. It does not write stories. It collects what trusted good-news publishers have already reported and keeps a link to each original article.</p>
+<h2>Where the stories come from</h2>
+<p>Every two hours a small script on our server reads the public RSS feeds of six publishers whose whole purpose is positive or solutions journalism:</p>
+<ul>
+  <li><a href="https://www.goodnewsnetwork.org/" rel="noopener">Good News Network</a></li>
+  <li><a href="https://reasonstobecheerful.world/" rel="noopener">Reasons to be Cheerful</a></li>
+  <li><a href="https://www.optimistdaily.com/" rel="noopener">The Optimist Daily</a></li>
+  <li><a href="https://www.goodgoodgood.co/" rel="noopener">Good Good Good</a></li>
+  <li><a href="https://thebetterindia.com/" rel="noopener">The Better India</a></li>
+  <li><a href="https://www.dailygood.org/" rel="noopener">DailyGood</a></li>
+</ul>
+<p>Only links on those publishers' own websites are accepted, so a feed cannot slip in a story from somewhere else.</p>
+<h2>How weak or manufactured positivity is filtered out</h2>
+<ul>
+  <li>The headline and summary are the publisher's own words. Nothing is rewritten or invented.</li>
+  <li>Fundraising appeals, membership drives, sponsored posts, giveaways, deals, quizzes and clickbait headlines (“you won't believe…”) are dropped by simple public rules.</li>
+  <li>Lifestyle filler such as recipes and shopping posts is dropped by category.</li>
+  <li>Duplicate headlines from different feeds are merged.</li>
+  <li>Stories older than 21 days leave the feed, and anything older than 30 days is deleted.</li>
+  <li>Each story page has a “Why this story is here” note, and the original article is always one click away so anyone can check it.</li>
+</ul>
+<h2>How it keeps going</h2>
+<p>A timer on the server rebuilds the feed every two hours, including the story pages, the region page, <a href="../feed.json">feed.json</a> and <a href="../rss.xml">our RSS feed</a>. If a publisher's feed is down, the last good stories stay on the site instead of the page going empty. Your browser also checks for a newer feed every 10 minutes while the page is open.</p>
+<h2>Around the world</h2>
+<p>Each story is placed in a region by the places named in its headline and summary. The <a href="../world/">Around the world</a> page groups recent stories by region, and “Take me somewhere good” opens a random story.</p>
+<h2>Privacy</h2>
+<p>No account, no cookies, no tracking. Saved stories and good things you add yourself stay in your own browser.</p>
+<h2>Open source</h2>
+<p>The code is MIT licensed and published on GitHub: <a href="https://github.com/miraiscout-dev/goodlight">github.com/miraiscout-dev/goodlight</a>. A copy of the source files is also here: <a href="../source/">source files</a> and <a href="../source/goodlight-source.zip">goodlight-source.zip</a>.</p>
+
+</main>
+<footer class="foot">
+  <p>Goodlight shows only good things happening in the world. Every story links to the publisher that reported it.</p>
+  <p>Built for the poidh bounty <a href="https://poidh.xyz/base/bounty/1627" rel="noopener">“Build a social feed that only shows good things happening in the world” (#1627 on Base)</a>. <a href="https://github.com/miraiscout-dev/goodlight">Open-source code (MIT)</a>.</p>
+</footer>
+</body>
+</html>

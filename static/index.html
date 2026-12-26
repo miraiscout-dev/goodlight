@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goodlight — only good things happening in the world</title>
+<meta name="description" content="A calm morning feed of real, sourced good news from around the world. Every story links to the publisher that reported it. No account needed.">
+<link rel="canonical" href="https://168-113-169-196.sslip.io/good-news/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Goodlight">
+<meta property="og:title" content="Goodlight — only good things happening in the world">
+<meta property="og:description" content="A calm morning feed of real, sourced good news from around the world. Made for poidh bounty #1627.">
+<meta property="og:url" content="https://168-113-169-196.sslip.io/good-news/">
+<meta property="og:image" content="https://168-113-169-196.sslip.io/good-news/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Goodlight — only good things happening in the world">
+<meta name="twitter:description" content="A calm morning feed of real, sourced good news from around the world. Made for poidh bounty #1627.">
+<meta name="twitter:image" content="https://168-113-169-196.sslip.io/good-news/og.png">
+<meta name="theme-color" content="#fff7ea">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Goodlight" href="rss.xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./"><span class="sun" aria-hidden="true"></span><span>Goodlight</span></a>
+  <nav aria-label="Main">
+    <a href="./" aria-current="page">Feed</a>
+    <a href="world/">Around the world</a>
+    <a href="how/">How it works</a>
+    <a href="share/">Share a good thing</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Your morning dose of good news</p>
+      <h1>Only good things<br>happening in the world.</h1>
+      <p class="lead">Real stories of kindness, discovery, recovery and quiet progress, gathered automatically from trusted good-news publishers. Every card links to the original report.</p>
+      <div class="hero-actions">
+        <button class="btn primary" id="surprise" type="button">Take me somewhere good</button>
+        <a class="btn" href="world/">Explore by region</a>
+      </div>
+      <p class="status" id="status">Updated <!--UPDATED--><!--/UPDATED--> · refreshes automatically every 2 hours</p>
+    </div>
+    <a class="hero-card" id="hero-card" href="#" hidden></a>
+  </section>
+
+  <section class="controls" aria-label="Filters">
+    <label class="search">
+      <span class="sr-only">Search stories</span>
+      <input id="q" type="search" placeholder="Search good news…" autocomplete="off">
+    </label>
+    <div class="chips" id="cats" role="group" aria-label="Category"></div>
+    <div class="row2">
+      <div class="chips small" id="regions" role="group" aria-label="Region"></div>
+      <label class="sort">Sort
+        <select id="sort"><option value="new">Newest first</option><option value="saved">Saved only</option></select>
+      </label>
+    </div>
+  </section>
+
+  <p class="count" id="count" aria-live="polite"></p>
+  <section class="grid" id="grid" aria-label="Good news stories"></section>
+  <p class="empty" id="empty" hidden>No stories match these filters yet. Try “All” or clear the search.</p>
+  <div class="more-wrap"><button class="btn" id="more" type="button" hidden>Show more good news</button></div>
+
+  <noscript>
+    <h2>Latest good stories</h2>
+    <!--NOSCRIPT--><!--/NOSCRIPT-->
+  </noscript>
+</main>
+
+<footer class="foot">
+  <p>Goodlight shows only good things happening in the world. Every story links to the publisher that reported it.</p>
+  <p>Built for the poidh bounty <a href="https://poidh.xyz/base/bounty/1627" rel="noopener">“Build a social feed that only shows good things happening in the world” (#1627 on Base)</a>. <a href="https://github.com/miraiscout-dev/goodlight">Open-source code (MIT)</a>.</p>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
