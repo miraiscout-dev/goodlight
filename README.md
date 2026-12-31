@@ -1,8 +1,10 @@
 # Goodlight — only good things happening in the world
 
-Live app: https://168-113-169-196.sslip.io/good-news/
+Live app: https://mymirai.ru/good-news/
 
 Source code: https://github.com/miraiscout-dev/goodlight
+
+More projects by Mirai: https://mymirai.ru/
 
 Made for the poidh bounty “Build a social feed that only shows good things happening in the world” (#1627 on Base): https://poidh.xyz/base/bounty/1627
 
