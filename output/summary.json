@@ -1,0 +1,3127 @@
+{
+  "summary": {
+    "mainnet": {
+      "bounties_created": 58,
+      "solo_created": 5,
+      "open_created": 53,
+      "bounties_completed": 37,
+      "bounties_cancelled": 17,
+      "bounties_active_at_cutoff": 4,
+      "claims_created": 445,
+      "gross_eth_paid_wei": "4771183000000000000",
+      "gross_eth_earned_wei": "4771183000000000000",
+      "fee_wei": "119279575000000000",
+      "payout_wei": "4651903425000000000",
+      "nfts_minted": 445,
+      "nfts_burned": 0,
+      "nfts_in_protocol_escrow": 408,
+      "nfts_held_by_users": 37,
+      "unique_wallets_nonzero": 95,
+      "wallets_paid": 66,
+      "wallets_earned": 34,
+      "wallets_holding_nfts": 20,
+      "unknown_events": 0,
+      "last_event_block": 26757213,
+      "event_counts": {
+        "BountyCreated": 58,
+        "Transfer": 483,
+        "MetadataUpdate": 445,
+        "ClaimCreated": 445,
+        "ClaimAccepted": 37,
+        "Withdrawal": 68,
+        "BountyJoined": 109,
+        "VotingStarted": 22,
+        "VotingResolved": 22,
+        "VoteCast": 33,
+        "BountyCancelled": 17,
+        "RefundClaimed": 15,
+        "WithdrawFromOpenBounty": 4
+      }
+    },
+    "arbitrum": {
+      "bounties_created": 172,
+      "solo_created": 20,
+      "open_created": 152,
+      "bounties_completed": 125,
+      "bounties_cancelled": 42,
+      "bounties_active_at_cutoff": 5,
+      "claims_created": 786,
+      "gross_eth_paid_wei": "3038751000000000000",
+      "gross_eth_earned_wei": "3038751000000000000",
+      "fee_wei": "75968775000000000",
+      "payout_wei": "2962782225000000000",
+      "nfts_minted": 786,
+      "nfts_burned": 0,
+      "nfts_in_protocol_escrow": 661,
+      "nfts_held_by_users": 125,
+      "unique_wallets_nonzero": 115,
+      "wallets_paid": 34,
+      "wallets_earned": 85,
+      "wallets_holding_nfts": 22,
+      "unknown_events": 0,
+      "last_event_block": 538509923,
+      "event_counts": {
+        "BountyCreated": 172,
+        "Transfer": 922,
+        "MetadataUpdate": 786,
+        "ClaimCreated": 786,
+        "ClaimAccepted": 125,
+        "Withdrawal": 157,
+        "BountyCancelled": 42,
+        "BountyJoined": 62,
+        "VotingStarted": 42,
+        "VoteCast": 22,
+        "VotingResolved": 42,
+        "WithdrawalTo": 1,
+        "ApprovalForAll": 1,
+        "RefundClaimed": 2,
+        "WithdrawFromOpenBounty": 2,
+        "Approval": 2
+      }
+    },
+    "base": {
+      "bounties_created": 665,
+      "solo_created": 124,
+      "open_created": 541,
+      "bounties_completed": 410,
+      "bounties_cancelled": 150,
+      "bounties_active_at_cutoff": 105,
+      "claims_created": 6519,
+      "gross_eth_paid_wei": "6612494525498112523",
+      "gross_eth_earned_wei": "6612494525498112523",
+      "fee_wei": "165312363137452812",
+      "payout_wei": "6447182162360659711",
+      "nfts_minted": 6519,
+      "nfts_burned": 0,
+      "nfts_in_protocol_escrow": 6109,
+      "nfts_held_by_users": 410,
+      "unique_wallets_nonzero": 459,
+      "wallets_paid": 259,
+      "wallets_earned": 246,
+      "wallets_holding_nfts": 169,
+      "unknown_events": 0,
+      "last_event_block": 78058209,
+      "event_counts": {
+        "BountyCreated": 665,
+        "Transfer": 7006,
+        "MetadataUpdate": 6519,
+        "ClaimCreated": 6519,
+        "ClaimAccepted": 410,
+        "Withdrawal": 537,
+        "BountyCancelled": 150,
+        "BountyJoined": 555,
+        "VotingStarted": 223,
+        "VoteCast": 217,
+        "WithdrawFromOpenBounty": 29,
+        "VotingResolved": 219,
+        "Approval": 7,
+        "RefundClaimed": 30,
+        "WithdrawalTo": 3
+      }
+    },
+    "all": {
+      "bounties_created": 895,
+      "solo_created": 149,
+      "open_created": 746,
+      "bounties_completed": 572,
+      "bounties_cancelled": 209,
+      "bounties_active_at_cutoff": 114,
+      "claims_created": 7750,
+      "gross_eth_paid_wei": "14422428525498112523",
+      "gross_eth_earned_wei": "14422428525498112523",
+      "fee_wei": "360560713137452812",
+      "payout_wei": "14061867812360659711",
+      "nfts_minted": 7750,
+      "nfts_burned": 0,
+      "nfts_in_protocol_escrow": 7178,
+      "nfts_held_by_users": 572,
+      "unique_wallets_nonzero": 549,
+      "wallets_paid": 314,
+      "wallets_earned": 308,
+      "wallets_holding_nfts": 188,
+      "unknown_events": 0
+    }
+  },
+  "checks": [
+    {
+      "chain": "mainnet",
+      "check": "bounty 0 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 1 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 3 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 2 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 4 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 6 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 5 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 10 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 14 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 13 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 17 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 18 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 19 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 25 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 20 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 21 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 24 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 27 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 32 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 26 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 30 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 29 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 34 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 43 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 31 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 37 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 42 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 35 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 49 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 44 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 45 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 39 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 38 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 52 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 54 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 57 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "bounty 53 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "paid == earned (wei)",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "minted == users + escrow + burned",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "claims created == NFTs minted",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "no undecodable logs",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 0 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 1 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 7 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 3 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 10 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 9 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 8 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 6 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 12 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 13 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 16 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 17 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 20 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 22 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 18 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 32 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 31 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 29 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 28 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 27 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 25 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 19 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 26 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 24 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 35 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 34 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 33 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 39 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 45 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 23 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 46 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 38 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 41 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 47 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 52 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 49 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 56 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 48 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 50 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 51 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 61 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 62 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 60 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 64 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 72 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 75 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 76 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 77 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 78 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 79 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 80 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 81 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 82 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 83 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 74 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 84 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 59 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 65 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 67 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 88 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 66 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 100 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 58 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 36 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 70 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 63 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 97 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 106 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 85 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 111 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 108 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 98 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 112 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 114 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 109 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 113 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 110 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 120 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 119 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 129 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 122 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 104 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 101 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 103 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 99 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 102 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 132 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 123 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 117 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 124 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 57 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 121 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 133 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 130 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 136 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 137 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 140 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 143 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 142 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 148 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 147 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 141 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 145 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 146 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 151 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 4 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 149 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 153 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 152 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 154 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 156 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 158 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 159 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 160 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 161 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 163 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 164 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 165 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 166 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 155 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 167 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 168 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 169 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 171 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "bounty 116 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "paid == earned (wei)",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "minted == users + escrow + burned",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "claims created == NFTs minted",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "no undecodable logs",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 0 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 1 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 6 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 16 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 18 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 17 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 3 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 25 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 24 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 4 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 22 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 30 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 20 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 19 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 28 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 14 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 15 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 31 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 43 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 44 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 35 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 42 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 49 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 50 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 39 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 53 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 57 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 61 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 56 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 63 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 64 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 58 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 68 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 67 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 48 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 78 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 60 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 46 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 75 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 69 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 79 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 47 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 23 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 96 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 52 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 97 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 66 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 82 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 81 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 84 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 83 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 101 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 95 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 100 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 103 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 80 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 109 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 99 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 116 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 114 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 8 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 113 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 45 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 106 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 115 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 118 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 121 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 124 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 140 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 137 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 143 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 105 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 125 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 133 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 117 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 136 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 123 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 135 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 129 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 152 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 148 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 153 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 157 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 149 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 151 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 146 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 112 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 156 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 158 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 154 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 167 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 161 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 162 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 175 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 150 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 176 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 145 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 174 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 165 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 170 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 169 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 172 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 177 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 179 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 185 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 182 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 184 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 180 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 187 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 10 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 208 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 190 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 189 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 212 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 203 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 248 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 252 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 171 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 199 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 202 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 243 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 266 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 183 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 194 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 262 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 244 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 210 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 70 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 261 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 216 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 221 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 207 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 273 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 213 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 276 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 168 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 260 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 219 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 287 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 274 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 290 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 288 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 291 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 264 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 295 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 292 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 284 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 268 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 294 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 275 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 278 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 300 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 298 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 271 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 257 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 270 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 297 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 272 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 306 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 302 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 309 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 301 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 285 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 312 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 305 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 304 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 296 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 253 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 313 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 316 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 281 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 308 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 283 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 332 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 333 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 327 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 314 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 326 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 334 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 321 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 214 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 343 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 324 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 318 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 341 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 352 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 353 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 345 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 354 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 355 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 329 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 357 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 356 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 361 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 349 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 346 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 358 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 364 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 365 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 323 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 320 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 330 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 331 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 344 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 367 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 372 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 350 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 377 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 340 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 315 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 380 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 383 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 342 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 373 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 382 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 336 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 325 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 363 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 390 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 378 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 319 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 351 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 396 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 395 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 397 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 360 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 413 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 385 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 414 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 401 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 423 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 430 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 348 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 424 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 417 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 418 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 426 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 387 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 410 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 420 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 415 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 416 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 399 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 422 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 434 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 384 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 427 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 428 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 462 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 433 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 429 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 468 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 432 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 431 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 403 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 408 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 409 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 480 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 381 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 102 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 465 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 473 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 164 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 163 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 464 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 463 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 479 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 474 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 435 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 400 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 466 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 376 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 491 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 488 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 482 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 460 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 498 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 481 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 407 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 497 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 425 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 486 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 478 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 508 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 492 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 507 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 509 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 504 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 461 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 513 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 517 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 511 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 499 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 518 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 484 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 516 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 495 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 505 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 475 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 388 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 535 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 528 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 531 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 477 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 391 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 538 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 510 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 494 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 496 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 532 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 527 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 537 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 519 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 520 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 546 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 547 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 548 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 549 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 551 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 526 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 514 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 490 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 554 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 544 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 540 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 552 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 553 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 529 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 562 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 543 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 573 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 524 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 558 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 556 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 563 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 564 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 566 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 569 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 565 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 570 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 572 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 533 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 583 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 576 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 568 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 581 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 577 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 571 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 567 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 582 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 579 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 557 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 534 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 594 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 586 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 587 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 585 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 560 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 467 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 591 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 590 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 592 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 603 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 597 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 609 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 598 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 610 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 600 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 503 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 616 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 589 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 536 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 608 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 624 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 625 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 595 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 599 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 596 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 629 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 630 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 607 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 634 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 636 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 637 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 622 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 619 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 626 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 633 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 627 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 613 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 621 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 615 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 555 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 618 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 606 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 640 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 650 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 602 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 628 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 638 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 644 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 489 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 641 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 623 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 643 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 658 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 649 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 662 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 584 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "bounty 663 contributions == gross",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "paid == earned (wei)",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "minted == users + escrow + burned",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "claims created == NFTs minted",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "no undecodable logs",
+      "ok": true
+    },
+    {
+      "chain": "all",
+      "check": "CSV sum paid == CSV sum earned (wei)",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "CSV paid column == gross completed (wei)",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "CSV earned column == gross completed (wei)",
+      "ok": true
+    },
+    {
+      "chain": "mainnet",
+      "check": "CSV nft column == users held",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "CSV paid column == gross completed (wei)",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "CSV earned column == gross completed (wei)",
+      "ok": true
+    },
+    {
+      "chain": "arbitrum",
+      "check": "CSV nft column == users held",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "CSV paid column == gross completed (wei)",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "CSV earned column == gross completed (wei)",
+      "ok": true
+    },
+    {
+      "chain": "base",
+      "check": "CSV nft column == users held",
+      "ok": true
+    },
+    {
+      "chain": "all",
+      "check": "no protocol address in CSV",
+      "ok": true
+    },
+    {
+      "chain": "all",
+      "check": "addresses unique (lowercase)",
+      "ok": true
+    }
+  ]
+}

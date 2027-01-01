@@ -1,0 +1,50 @@
+{
+  "mainnet": {
+    "stateBlock": 26757269,
+    "mode": "archive state at cutoff",
+    "mismatches": [],
+    "bountyCounter": 58,
+    "bountiesFromLogs": 58,
+    "claimCounterAtCutoff": 446,
+    "bountiesCheckedAgainstState": 58,
+    "tokensCheckedOwnerOf": 445,
+    "tokensOwnerMatch": 445,
+    "nftBalanceOfCoreAtState": 408,
+    "escrowFromLogs": 408,
+    "tokenBeyondCounterExists": false
+  },
+  "arbitrum": {
+    "stateBlock": 538706844,
+    "mode": "latest state + post-cutoff log diff",
+    "mismatches": [],
+    "post_cutoff": {
+      "newBounties": 0,
+      "newClaims": 0,
+      "touchedBounties": 0,
+      "touchedTokens": 0
+    },
+    "bountyCounter": 172,
+    "bountiesFromLogs": 172,
+    "claimCounterAtCutoff": 787,
+    "bountiesCheckedAgainstState": 172,
+    "tokensCheckedOwnerOf": 786,
+    "tokensOwnerMatch": 786,
+    "nftBalanceOfCoreAtState": 661,
+    "escrowFromLogs": 661,
+    "tokenBeyondCounterExists": false
+  },
+  "base": {
+    "stateBlock": 78072121,
+    "mode": "archive state at cutoff",
+    "mismatches": [],
+    "bountyCounter": 665,
+    "bountiesFromLogs": 665,
+    "claimCounterAtCutoff": 6520,
+    "bountiesCheckedAgainstState": 665,
+    "tokensCheckedOwnerOf": 6519,
+    "tokensOwnerMatch": 6519,
+    "nftBalanceOfCoreAtState": 6109,
+    "escrowFromLogs": 6109,
+    "tokenBeyondCounterExists": false
+  }
+}
